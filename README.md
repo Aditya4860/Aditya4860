@@ -25,9 +25,9 @@
 
 Welcome to my profile and engineering monorepo! I am **Aditya Jain**, a Computer Science & Engineering student at **VIT Bhopal University**, passionate about building scalable, intelligent, and data-driven software solutions.
 
-- 🤖 **AI & Machine Learning**: Exploring deep learning, NLP, computer vision, and foundation models (OpenAI Whisper, PyTorch, Scikit-learn).
-- 📈 **Data Science & Analytics**: End-to-end data pipelines, predictive modeling, statistical analysis, and interactive dashboard analytics (Pandas, NumPy, Matplotlib, Seaborn).
-- 🌐 **Full-Stack Development**: Scalable backend architectures with **ASP.NET Core MVC 8 / C#** and **FastAPI / Python**, coupled with modern responsive user interfaces in **React 18** and **Tailwind CSS**.
+- 🤖 **AI & Machine Learning**: Building calibrated, explainable ML models (Scikit-learn, Optuna, SHAP, MLflow), recommender systems, and LLM-powered apps (Claude, Gemini, RAG pipelines).
+- 📈 **Data Science & Analytics**: End-to-end data pipelines, predictive modeling, statistical analysis, model evaluation, and interactive dashboards (Pandas, NumPy, Matplotlib, Seaborn, Streamlit).
+- 🌐 **Full-Stack Development**: Scalable backends with **FastAPI / Python**, **ASP.NET Core MVC 8 / C#**, and **Next.js 14 / TypeScript**, paired with responsive interfaces built in **React 18** and **Tailwind CSS**.
 - 🗄 **Data Engineering & Storage**: Relational schema design, ORM optimization, and indexing with **PostgreSQL**, **SQL Server**, and **MySQL**.
 
 ---
@@ -37,16 +37,17 @@ Welcome to my profile and engineering monorepo! I am **Aditya Jain**, a Computer
 <div align="center">
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cs,js,ts,html,css,react,tailwind,bootstrap,dotnet,fastapi,pytorch,sklearn,mysql,postgres,git,github,vscode,visualstudio,pycharm,postman,aws&theme=dark&perline=11" alt="Technical Skills, ML Frameworks, and Developer Tools" />
+  <img src="https://skillicons.dev/icons?i=python,java,cs,js,ts,html,css,react,nextjs,tailwind,bootstrap,dotnet,fastapi,pytorch,sklearn,mysql,postgres,prisma,docker,git,github,vscode,visualstudio,pycharm,postman,aws&theme=dark&perline=13" alt="Technical Skills, ML Frameworks, and Developer Tools" />
 </p>
 
 | Category | Technologies |
 |---|---|
-| **Languages** | Java, Python, C#, SQL, JavaScript |
-| **Web Technologies** | HTML5, CSS3, JavaScript, Bootstrap, Streamlit, ASP.NET Core, React 18 |
-| **Machine Learning & Data** | Scikit-learn, Pandas, NumPy, Feature Engineering, Model Deployment, PyTorch, OpenAI Whisper |
-| **Databases** | MySQL, PostgreSQL, SQL Server |
-| **Tools & Platforms** | Git, GitHub, AWS, VS Code, PyCharm, Jupyter Notebook, Visual Studio, Postman, TMDB API, Pickle, Joblib |
+| **Languages** | Java, Python, C#, TypeScript, JavaScript, SQL |
+| **Web Technologies** | React 18, Next.js 14, FastAPI, ASP.NET Core, Streamlit, Tailwind CSS, Bootstrap, HTML5, CSS3 |
+| **Machine Learning & Data** | Scikit-learn, Pandas, NumPy, Optuna, SHAP, MLflow, PyTorch, Feature Engineering, Model Deployment |
+| **AI & LLMs** | Anthropic Claude API, Google Gemini API, RAG, Qdrant, OpenAI Whisper |
+| **Databases & ORMs** | PostgreSQL, MySQL, SQL Server, Prisma, SQLAlchemy, Entity Framework Core |
+| **Tools & Platforms** | Git, GitHub Actions, Docker, AWS, Vercel, VS Code, PyCharm, Jupyter Notebook, Visual Studio, Postman |
 
 </div>
 
@@ -75,49 +76,46 @@ Welcome to my profile and engineering monorepo! I am **Aditya Jain**, a Computer
 
 ---
 
-## 🚀 Projects Directory
+## 🚀 Featured Projects
 
 <table>
   <thead>
     <tr>
       <th>Project</th>
       <th>Domain & Stack</th>
-      <th>Architectural & Engineering Highlights</th>
-      <th>Status</th>
-      <th>Repository / Docs</th>
+      <th>Highlights</th>
+      <th>Links</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Enterprise Library Management System</strong></td>
-      <td><code>Full Stack</code> · <code>ASP.NET Core MVC 8</code> · <code>EF Core</code> · <code>PostgreSQL</code></td>
-      <td>Role-Based Access Control (Admin/Librarian/Student), automated fine calculation, Chart.js analytics, and 5,000+ realistic seeded records.</td>
-      <td><img src="https://img.shields.io/badge/Production-2ea043?style=flat-square"/></td>
-      <td><a href="./mponline/README.md"><strong>Explore LMS →</strong></a></td>
+      <td><strong>📄 DocSense</strong><br/><sub>RAG document Q&A with measured quality</sub></td>
+      <td><code>AI & RAG</code> · <code>FastAPI</code> · <code>Next.js</code> · <code>Qdrant</code> · <code>BM25</code> · <code>Cross-encoder reranker</code> · <code>Docker</code></td>
+      <td>Upload PDFs and ask questions; answers come with page-level citations, and the app declines questions its documents don't cover. A hand-checked 119-question test set shows hybrid search plus reranking raising hit rate @5 from <b>65.3%</b> (vector-only) to <b>94.9%</b>, with MRR <b>0.83</b>. Results appear on a built-in evaluation dashboard.</td>
+      <td><a href="https://github.com/Aditya4860/DocSense"><strong>Repository</strong></a></td>
     </tr>
     <tr>
-      <td><strong>Smart Expense Tracker & Analytics</strong></td>
-      <td><code>Full Stack & Analytics</code> · <code>FastAPI</code> · <code>React 18</code> · <code>PostgreSQL</code></td>
-      <td>Repository pattern backend with async SQLAlchemy, JWT dual-token auth, rate limiting, cash flow visualizations, and financial health scoring.</td>
-      <td><img src="https://img.shields.io/badge/Production-2ea043?style=flat-square"/></td>
-      <td><a href="./expense-tracker/README.md"><strong>Explore Tracker →</strong></a></td>
+      <td><strong>🏦 Loan Approval Predictor</strong><br/><sub>Calibrated, cost-aware credit-risk model</sub></td>
+      <td><code>Machine Learning</code> · <code>scikit-learn</code> · <code>Optuna</code> · <code>SHAP</code> · <code>MLflow</code> · <code>FastAPI</code> · <code>Streamlit</code> · <code>Docker</code></td>
+      <td>Picks the decision threshold from an explicit cost matrix, explains every decision with SHAP reasons, and includes a fairness audit. On a held-out test set it catches <b>90.3%</b> of risky applicants (vs 63.1% for the original model), with ROC-AUC <b>0.925</b> and <b>37%</b> lower expected cost per applicant. Runs on synthetic data.</td>
+      <td><a href="https://loan-approval-predictor-8p7kwsfdj5l8wbymj9y3nx.streamlit.app/"><strong>Live demo</strong></a><br/><a href="https://github.com/Aditya4860/Loan-Approval-Predictor">Repository</a></td>
     </tr>
     <tr>
-      <td><strong>Whisper AI Transcriber</strong></td>
-      <td><code>AI & NLP</code> · <code>Python</code> · <code>OpenAI Whisper</code> · <code>FFmpeg</code> · <code>Flask</code></td>
-      <td>GPU-accelerated multi-lingual audio/video speech-to-text pipeline with timestamp generation and subtitle formatting.</td>
-      <td><img src="https://img.shields.io/badge/Completed-2ea043?style=flat-square"/></td>
-      <td><code>python_Projects/</code></td>
+      <td><strong>🎬 CineMatch</strong><br/><sub>Hybrid movie recommender</sub></td>
+      <td><code>Recommender Systems</code> · <code>Python</code> · <code>TF-IDF</code> · <code>FastAPI</code> · <code>Streamlit</code> · <code>TMDB API</code></td>
+      <td>Recommends from 4,803 films using a separate similarity score for each field (plot, cast, crew, studio, keywords). Tested against real MovieLens co-likes: <b>18.0% P@10</b>, about 3× the CountVectorizer baseline (5.7%). Includes a REST API and a CLI.</td>
+      <td><a href="https://movie-recommender-4860.streamlit.app/"><strong>Live demo</strong></a><br/><a href="https://github.com/Aditya4860/Movie_Recommender">Repository</a></td>
     </tr>
     <tr>
-      <td><strong>Event Management Platform</strong></td>
-      <td><code>Full Stack</code> · <code>ASP.NET Core MVC</code> · <code>SQL Server</code> · <code>Bootstrap 5</code></td>
-      <td>Multi-tiered event ticketing, registrant management, dynamic scheduling, and administrator approval pipeline.</td>
-      <td><img src="https://img.shields.io/badge/Active-58a6ff?style=flat-square"/></td>
-      <td><code>mponline/</code></td>
+      <td><strong>💰 Zenith: Smart Expense Tracker</strong><br/><sub>Personal finance app</sub></td>
+      <td><code>Full Stack</code> · <code>FastAPI</code> · <code>React 18</code> · <code>Tailwind CSS</code> · <code>PostgreSQL</code> · <code>Gemini AI</code></td>
+      <td>Async SQLAlchemy backend built on the repository pattern, with JWT dual-token auth and rate limiting. Features category budgets with alerts, recurring transactions, reminders, cash-flow analytics and an AI financial assistant powered by Gemini.</td>
+      <td><a href="https://github.com/Aditya4860/smart-expense-tracker"><strong>Repository</strong></a></td>
     </tr>
   </tbody>
 </table>
+
+<p align="center"><sub>More on my profile: <a href="https://github.com/Aditya4860/HealthCare-Appoinment">HealthSync</a> (Next.js + Claude API healthcare scheduling) and an <a href="https://github.com/Aditya4860/LMS">ASP.NET Core Library Management System</a> with 5,000+ seeded records.</sub></p>
 
 ---
 
